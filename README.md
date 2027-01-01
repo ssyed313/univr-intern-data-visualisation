@@ -1,28 +1,23 @@
-# Data Visualisation & Interactive Analytics
+# University of Verona – Data Visualisation
 
-A collection of Python-based data visualisation and interactive dashboard projects developed during my internship at the University of Verona.
+This repository folder contains the two HTML visualisation previews currently available in the conversation.
 
-## Areas of Work
+## Visualisations
 
-- Interactive data visualisation using Plotly
-- Geospatial mapping using Folium
-- Network analysis and node-link visualisation using NetworkX
-- Interactive dashboard previews using Dash
-- Data processing and exploratory analysis
-- Text analytics and network analysis
+- `visualisations/06_dash_scatter_preview.html` – Dash scatter-plot preview.
+- `visualisations/07_crossfilter_static_preview.html` – static cross-filtering dashboard preview.
 
-## Technologies
+## Screenshots
 
-Python, Pandas, Plotly, Dash, Folium, NetworkX, GeoPandas, scikit-learn, Matplotlib, Seaborn, Jupyter Notebook and HTML.
+Screenshots have not been included because a faithful browser rendering could not be verified in this environment. Open the HTML files in a browser to inspect them and capture screenshots directly.
 
-## Interactive Visualisation Examples
+## Additional files needed
 
-- Plotly interactive charts
-- Folium geographical maps
-- Network node-link diagrams
-- Dash scatter-plot previews
-- Cross-filtering dashboard previews
+The following previously discussed files were not available as actual attachments when this package was prepared:
 
-## Context
+- `myplot.html`
+- `folium_example.html`
+- `network_node_link.html`
+- `_plotly_29_00.html`
 
-Developed as part of a Data Visualisation course modernisation internship at the University of Verona, under the supervision of Prof. Andrea Giacchetti.
+Upload the original files before adding them to this repository. Do not substitute recreated or placeholder files.
